@@ -1,0 +1,16 @@
+W:\2026-12-10 Akna Projekt\Akna Projekt C#\Akna Projekt C#\bin\Debug\net10.0\Akna Projekt C#.exe
+W:\2026-12-10 Akna Projekt\Akna Projekt C#\Akna Projekt C#\bin\Debug\net10.0\Akna Projekt C#.deps.json
+W:\2026-12-10 Akna Projekt\Akna Projekt C#\Akna Projekt C#\bin\Debug\net10.0\Akna Projekt C#.runtimeconfig.json
+W:\2026-12-10 Akna Projekt\Akna Projekt C#\Akna Projekt C#\bin\Debug\net10.0\Akna Projekt C#.dll
+W:\2026-12-10 Akna Projekt\Akna Projekt C#\Akna Projekt C#\bin\Debug\net10.0\Akna Projekt C#.pdb
+W:\2026-12-10 Akna Projekt\Akna Projekt C#\Akna Projekt C#\obj\Debug\net10.0\Akna Projekt C#.GeneratedMSBuildEditorConfig.editorconfig
+W:\2026-12-10 Akna Projekt\Akna Projekt C#\Akna Projekt C#\obj\Debug\net10.0\Akna Projekt C#.AssemblyInfoInputs.cache
+W:\2026-12-10 Akna Projekt\Akna Projekt C#\Akna Projekt C#\obj\Debug\net10.0\Akna Projekt C#.AssemblyInfo.cs
+W:\2026-12-10 Akna Projekt\Akna Projekt C#\Akna Projekt C#\obj\Debug\net10.0\Akna Projekt C#.csproj.CoreCompileInputs.cache
+W:\2026-12-10 Akna Projekt\Akna Projekt C#\Akna Projekt C#\obj\Debug\net10.0\Akna Projekt C#.dll
+W:\2026-12-10 Akna Projekt\Akna Projekt C#\Akna Projekt C#\obj\Debug\net10.0\refint\Akna Projekt C#.dll
+W:\2026-12-10 Akna Projekt\Akna Projekt C#\Akna Projekt C#\obj\Debug\net10.0\Akna Projekt C#.pdb
+W:\2026-12-10 Akna Projekt\Akna Projekt C#\Akna Projekt C#\obj\Debug\net10.0\Akna Projekt C#.genruntimeconfig.cache
+W:\2026-12-10 Akna Projekt\Akna Projekt C#\Akna Projekt C#\obj\Debug\net10.0\ref\Akna Projekt C#.dll
+W:\2026-12-10 Akna Projekt\Akna Projekt C#\Akna Projekt C#\obj\Debug\net10.0\Akna Pro.CDB90ECB.Up2Date
+W:\2026-12-10 Akna Projekt\Akna Projekt C#\Akna Projekt C#\bin\Debug\net10.0\Akna Projekt C#.runtimeconfig.dev.json
